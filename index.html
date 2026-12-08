@@ -1,0 +1,424 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABU | Frontend Developer</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #07111f;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(7,17,31,0.95);
+    border-bottom: 1px solid #1e3450;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    min-height: 85vh;
+    padding: 100px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-text {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero p {
+    color: #a8b8cc;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.tag {
+    color: #38bdf8;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 28px;
+    background: #0284c7;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #38bdf8;
+    color: #07111f;
+    transform: translateY(-3px);
+}
+
+.profile {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    border: 5px solid #38bdf8;
+    background: #102b48;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 90px;
+    font-weight: bold;
+    color: #38bdf8;
+    box-shadow: 0 0 50px #0284c755;
+}
+
+section {
+    padding: 85px 10%;
+}
+
+.section-title {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title span {
+    color: #38bdf8;
+}
+
+.about {
+    background: #0b1b2e;
+    text-align: center;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    color: #b6c5d6;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+    gap: 20px;
+}
+
+.skill {
+    background: #10243b;
+    padding: 30px;
+    text-align: center;
+    border: 1px solid #203d5d;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+}
+
+.skill h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.skill p {
+    color: #a8b8cc;
+}
+
+.projects {
+    background: #0b1b2e;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 25px;
+}
+
+.project {
+    background: #10243b;
+    border: 1px solid #203d5d;
+    border-radius: 15px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-7px);
+    border-color: #38bdf8;
+}
+
+.project h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.project p {
+    color: #b6c5d6;
+    line-height: 1.7;
+}
+
+.project small {
+    display: inline-block;
+    color: #38bdf8;
+    margin-top: 15px;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    color: #b6c5d6;
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #050d18;
+    color: #8194aa;
+}
+
+@media(max-width:700px) {
+    header {
+        padding: 18px 5%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 12px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 70px 6%;
+    }
+
+    .profile {
+        width: 180px;
+        height: 180px;
+        font-size: 65px;
+    }
+
+    section {
+        padding: 65px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ABU.DEV</div>
+
+    <nav>
+        <a href="#home">Bosh sahifa</a>
+        <a href="#about">Men haqimda</a>
+        <a href="#skills">Ko‘nikmalar</a>
+        <a href="#projects">Loyihalar</a>
+        <a href="#contact">Aloqa</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+
+    <div class="hero-text">
+        <div class="tag">SALOM, MEN ABUMAN!</div>
+
+        <h1>
+            Men <span>Frontend</span><br>
+            Developer bo‘lishni<br>
+            maqsad qilganman.
+        </h1>
+
+        <p>
+            HTML, CSS va JavaScript yordamida
+            zamonaviy va chiroyli veb-saytlar
+            yaratishni o‘rganyapman.
+        </p>
+
+        <a href="#projects" class="btn">
+            Loyihalarimni ko‘rish
+        </a>
+    </div>
+
+    <div class="profile">A</div>
+
+</div>
+
+<section class="about" id="about">
+
+    <h2 class="section-title">
+        Men <span>haqimda</span>
+    </h2>
+
+    <p>
+        Men 14 yoshli yosh dasturlash o‘rganuvchisiman.
+        Web dasturlashga qiziqaman.
+        HTML, CSS va JavaScript bilan ishlayman.
+        Hozirda yangi loyihalar yaratish, bilimlarimni
+        oshirish va jamoada ishlashni o‘rganish ustida
+        shug‘ullanyapman.
+        Kelajakda professional Frontend Developer
+        bo‘lishni maqsad qilganman.
+    </p>
+
+</section>
+
+<section id="skills">
+
+    <h2 class="section-title">
+        Mening <span>ko‘nikmalarim</span>
+    </h2>
+
+    <div class="skills">
+
+        <div class="skill">
+            <h3>HTML</h3>
+            <p>Veb-sahifa tuzilishini yaratish</p>
+        </div>
+
+        <div class="skill">
+            <h3>CSS</h3>
+            <p>Sayt dizayni va bezaklari</p>
+        </div>
+
+        <div class="skill">
+            <h3>JavaScript</h3>
+            <p>Saytga interaktivlik qo‘shish</p>
+        </div>
+
+        <div class="skill">
+            <h3>VS Code</h3>
+            <p>Kod yozish va loyihalar yaratish</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="projects" id="projects">
+
+    <h2 class="section-title">
+        Mening <span>loyihalarim</span>
+    </h2>
+
+    <div class="project-grid">
+
+        <div class="project">
+            <h3>ABU HTML ACADEMY</h3>
+
+            <p>
+                HTML dasturlashni boshlovchilarga
+                tushuntirish uchun yaratilgan
+                birinchi amaliy loyiham.
+            </p>
+
+            <small>HTML • CSS • JavaScript</small>
+        </div>
+
+        <div class="project">
+            <h3>Portfolio Website</h3>
+
+            <p>
+                O‘zim haqimda, bilimlarim va
+                loyihalarim haqida ma'lumot
+                beruvchi shaxsiy portfolio.
+            </p>
+
+            <small>HTML • CSS</small>
+        </div>
+
+        <div class="project">
+            <h3>Keyingi loyiham</h3>
+
+            <p>
+                Hozirda yangi va foydali
+                web-loyihalar ustida ishlashni
+                rejalashtiryapman.
+            </p>
+
+            <small>COMING SOON</small>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">
+        Men bilan <span>bog‘laning</span>
+    </h2>
+
+    <p>
+        Hamkorlik va dasturlash loyihalari
+        bo‘yicha murojaat qilishingiz mumkin.
+    </p>
+
+<a href="https://t.me/Abuuciservic"
+   class="btn"
+   target="_blank">
+    Telegram orqali bog‘lanish
+</a>
+
+</section>
+
+<footer>
+    © 2026 ABU.DEV | My Developer Portfolio
+</footer>
+
+</body>
+</html>
